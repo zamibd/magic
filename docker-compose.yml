@@ -18,6 +18,8 @@ services:
     container_name: imzami_php
     volumes:
       - ./app:/var/www/html
+    depends_on:
+      - redis
 
   db:
     image: mariadb:lts
@@ -30,6 +32,27 @@ services:
       MARIADB_PASSWORD: Docker@11221099
     volumes:
       - db_data:/var/lib/mysql
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: imzami_phpmyadmin
+    restart: always
+    ports:
+      - "8080:80"
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: Docker@11221099
+    depends_on:
+      - db
+
+  redis:
+    image: redis:latest
+    container_name: imzami_redis
+    restart: always
+    ports:
+      - "6379:6379"
 
 volumes:
   db_data:
