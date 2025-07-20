@@ -1,0 +1,268 @@
+{
+    "banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Banner Section",
+        "content": {
+            "heading": "text",
+            "subheading": "text"
+        }
+    },
+    "app_link": {
+        "builder": true,
+        "no_selection": true,
+        "name": "App Link Content",
+        "content": {
+            "images": {
+                "play_store_image": {
+                    "size": "180x50"
+                },
+                "app_store_image": {
+                    "size": "180x50"
+                }
+            },
+            "user_app_download_link_android": "text",
+            "user_app_download_link_ios": "text",
+            "agent_app_download_link_android": "text",
+            "agent_app_download_link_ios": "text",
+            "merchant_app_download_link_android": "text",
+            "merchant_app_download_link_ios": "text"
+        }
+    },
+    "about": {
+        "builder": true,
+        "name": "About Us",
+        "content": {
+            "left_title": "text",
+            "left_subtitle": "text",
+            "right_title": "text",
+            "right_subtitle": "text",
+            "images": {
+                "banner_one": {
+                    "size": "415x990"
+                },
+                "banner_two": {
+                    "size": "415x850"
+                },
+                "banner_three": {
+                    "size": "415x990"
+                },
+                "left_thumb": {
+                    "size": "80x80"
+                },
+                "right_thumb": {
+                    "size": "80x80"
+                }
+            }
+        }
+    },
+    "feature": {
+        "builder": true,
+        "name": "Feature Section",
+        "element": {
+            "title": "text",
+            "subtitle": "textarea",
+            "images": {
+                "image": {
+                    "size": "500x1025"
+                }
+            },
+            "modal": true
+        }
+    },
+    "why_choose_us": {
+        "builder": false,
+        "name": "Why Choose Us",
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "1920x1080"
+                }
+            },
+            "heading": "text",
+            "subheading": "text"
+        },
+        "element": {
+            "images": {
+                "icon": {
+                    "size": "512x512"
+                }
+            },
+            "title": "text",
+            "short_details": "textarea",
+            "modal": true
+        }
+    },
+    "cta": {
+        "builder": true,
+        "name": "CTA Section",
+        "content": {
+            "heading": "text",
+            "subheading": "text",
+            "button_text": "text",
+            "button_link": "text"
+        }
+    },
+    "app_details": {
+        "builder": true,
+        "no_selection": true,
+        "name": "App Details",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "380x770"
+                }
+            },
+            "heading": "text",
+            "subheading": "textarea"
+        },
+        "element": {
+            "feature_text": "text",
+            "feature_icon": "text",
+            "modal": true
+        }
+    },
+    "account_step": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Account Step Section",
+        "content": {
+            "heading": "text"
+        },
+        "element": {
+            "images": {
+                "images": {
+                    "size": "380x770"
+                }
+            },
+            "title": "text",
+            "subtitle": "textarea",
+            "modal": true
+        }
+    },
+    "testimonial": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Testimonial Section",
+        "content": {
+            "heading": "text",
+            "subheading": "text"
+        },
+        "element": {
+            "images": {
+                "author_image": {
+                    "size": "80x80"
+                }
+            },
+            "author_name": "text",
+            "designation": "text",
+            "quote_title": "text",
+            "quote": "textarea",
+            "modal": false
+        }
+    },
+    "contact_us": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Contact Us Page",
+        "content": {
+            "heading": "text",
+            "subheading": "text"
+        }
+    },
+    "policy_pages": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Policy Pages",
+        "element": {
+            "title": "text",
+            "slug": "title",
+            "details": "textarea-nic",
+            "modal": false
+        }
+    },
+    "agent_login": {
+        "builder": true,
+        "name": "Agent Login & Reg",
+        "no_selection": true,
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "1920x1280"
+                }
+            }
+        }
+    },
+    "merchant_login": {
+        "builder": true,
+        "name": "Merchant Login & Reg",
+        "no_selection": true,
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "1920x1280"
+                }
+            }
+        }
+    },
+    "app_banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "App Banner",
+        "element": {
+            "images": {
+                "image": {
+                    "size": "390x130"
+                }
+            },
+            "link": "link",
+            "modal": true
+        }
+    },
+    "faq": {
+        "builder": true,
+        "name": "FAQ Section",
+        "no_selection": true,
+        "element": {
+            "question": "text",
+            "answer": "textarea-nic",
+            "modal": false
+        }
+    },
+    "kyc": {
+        "builder": true,
+        "no_selection": true,
+        "name": "KYC Content",
+        "content": {
+            "required": "text",
+            "pending": "text",
+            "reject": "text"
+        }
+    },
+    "register_disable": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Registration Disable",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "280x280"
+                }
+            },
+            "heading": "text",
+            "subheading": "text",
+            "button_name": "text",
+            "button_url": "text"
+        }
+    },
+    "rewards_faq": {
+        "builder": true,
+        "name": "Rewards FAQ",
+        "no_selection": true,
+        "element": {
+            "question": "text",
+            "answer": "textarea-nic",
+            "modal": false
+        }
+    }
+}

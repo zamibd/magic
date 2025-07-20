@@ -1,0 +1,1270 @@
+{
+    "dashboard": {
+        "keyword": [
+            "Dashboard",
+            "Home",
+            "Panel",
+            "Admin",
+            "Control center",
+            "Overview",
+            "Main hub",
+            "Management hub",
+            "Administrative hub",
+            "Central hub",
+            "Command center",
+            "Administrator portal",
+            "Centralized interface",
+            "Admin console",
+            "Management dashboard",
+            "Main screen",
+            "Administrative dashboard",
+            "Command dashboard",
+            "Main control panel"
+        ],
+        "title": "Dashboard",
+        "icon": "las la-home",
+        "route_name": "admin.dashboard",
+        "menu_active": "admin.dashboard"
+    },
+    "manage_users": {
+        "header": "MANAGE USERS",
+        "title": "Manage Users",
+        "icon": "las la-users",
+        "counters": [
+            "bannedUsersCount",
+            "emailUnverifiedUsersCount",
+            "mobileUnverifiedUsersCount",
+            "kycUnverifiedUsersCount",
+            "kycPendingUsersCount"
+        ],
+        "menu_active": "admin.users*",
+        "submenu": [
+            {
+                "keyword": [
+                    "active users",
+                    "Manage Users",
+                    "User management",
+                    "User control",
+                    "User status",
+                    "User activity",
+                    "User analytics"
+                ],
+                "title": "Active Users",
+                "route_name": "admin.users.active",
+                "menu_active": "admin.users.active"
+            },
+            {
+                "keyword": [
+                    "banned users",
+                    "Manage Users",
+                    "User management",
+                    "Account bans",
+                    "User activity"
+                ],
+                "title": "Banned Users",
+                "route_name": "admin.users.banned",
+                "menu_active": "admin.users.banned",
+                "counter": "bannedUsersCount"
+            },
+            {
+                "keyword": [
+                    "email unverified users",
+                    "Manage Users",
+                    "User verification",
+                    "User authentication",
+                    "User management"
+                ],
+                "title": "Email Unverified",
+                "route_name": "admin.users.email.unverified",
+                "menu_active": "admin.users.email.unverified",
+                "counter": "emailUnverifiedUsersCount"
+            },
+            {
+                "keyword": [
+                    "mobile unverified users",
+                    "Manage Users",
+                    "User verification",
+                    "User authentication",
+                    "User management"
+                ],
+                "title": "Mobile Unverified",
+                "route_name": "admin.users.mobile.unverified",
+                "menu_active": "admin.users.mobile.unverified",
+                "counter": "mobileUnverifiedUsersCount"
+            },
+            {
+                "keyword": [
+                    "kyc unverified users",
+                    "Manage Users",
+                    "User verification",
+                    "User authentication",
+                    "User management"
+                ],
+                "title": "KYC Unverified",
+                "route_name": "admin.users.kyc.unverified",
+                "menu_active": "admin.users.kyc.unverified",
+                "counter": "kycUnverifiedUsersCount"
+            },
+            {
+                "keyword": [
+                    "kyc pending users",
+                    "Manage Users",
+                    "User verification",
+                    "User authentication",
+                    "User management"
+                ],
+                "title": "KYC Pending",
+                "route_name": "admin.users.kyc.pending",
+                "menu_active": "admin.users.kyc.pending",
+                "counter": "kycPendingUsersCount"
+            },
+            {
+                "keyword": [
+                    "with balance users",
+                    "Manage Users",
+                    "User management",
+                    "User activity",
+                    "Account management"
+                ],
+                "title": "With Balance",
+                "route_name": "admin.users.with.balance",
+                "menu_active": "admin.users.with.balance"
+            },
+            {
+                "keyword": [
+                    "all users users",
+                    "Manage Users",
+                    "User management",
+                    "User control",
+                    "User activity",
+                    "User analytics"
+                ],
+                "title": "All Users",
+                "route_name": "admin.users.all",
+                "menu_active": "admin.users.all"
+            },
+            {
+                "keyword": [
+                    "send notification users",
+                    "Manage Users",
+                    "User notifications",
+                    "User management",
+                    "User activity"
+                ],
+                "title": "Send Notification",
+                "route_name": "admin.users.notification.all",
+                "menu_active": "admin.users.notification.all"
+            }
+        ]
+    },
+    "manage_agents": {
+        "title": "Manage Agents",
+        "icon": "las la-user-secret",
+        "counters": [
+            "bannedAgentsCount",
+            "emailUnverifiedAgentsCount",
+            "mobileUnverifiedAgentsCount",
+            "kycUnverifiedAgentsCount",
+            "kycPendingAgentsCount"
+        ],
+        "menu_active": "admin.agents*",
+        "submenu": [
+            {
+                "keyword": [
+                    "active agents",
+                    "Manage Agents",
+                    "Agent management",
+                    "Agent control",
+                    "Agent status",
+                    "Agent activity",
+                    "Agent analytics"
+                ],
+                "title": "Active Agents",
+                "route_name": "admin.agents.active",
+                "menu_active": "admin.agents.active"
+            },
+            {
+                "keyword": [
+                    "banned agents",
+                    "Manage Agents",
+                    "Agent management",
+                    "Account bans",
+                    "Agent activity"
+                ],
+                "title": "Banned Agents",
+                "route_name": "admin.agents.banned",
+                "menu_active": "admin.agents.banned",
+                "counter": "bannedAgentsCount"
+            },
+            {
+                "keyword": [
+                    "email unverified agents",
+                    "Manage Agents",
+                    "Agent verification",
+                    "Agent authentication",
+                    "Agent management"
+                ],
+                "title": "Email Unverified",
+                "route_name": "admin.agents.email.unverified",
+                "menu_active": "admin.agents.email.unverified",
+                "counter": "emailUnverifiedAgentsCount"
+            },
+            {
+                "keyword": [
+                    "mobile unverified agents",
+                    "Manage Agents",
+                    "Agent verification",
+                    "Agent authentication",
+                    "Agent management"
+                ],
+                "title": "Mobile Unverified",
+                "route_name": "admin.agents.mobile.unverified",
+                "menu_active": "admin.agents.mobile.unverified",
+                "counter": "mobileUnverifiedAgentsCount"
+            },
+            {
+                "keyword": [
+                    "kyc unverified agents",
+                    "Manage Agents",
+                    "Agent verification",
+                    "Agent authentication",
+                    "Agent management"
+                ],
+                "title": "KYC Unverified",
+                "route_name": "admin.agents.kyc.unverified",
+                "menu_active": "admin.agents.kyc.unverified",
+                "counter": "kycUnverifiedAgentsCount"
+            },
+            {
+                "keyword": [
+                    "kyc pending agents",
+                    "Manage Agents",
+                    "Agent verification",
+                    "Agent authentication",
+                    "Agent management"
+                ],
+                "title": "KYC Pending",
+                "route_name": "admin.agents.kyc.pending",
+                "menu_active": "admin.agents.kyc.pending",
+                "counter": "kycPendingAgentsCount"
+            },
+            {
+                "keyword": [
+                    "with balance agents",
+                    "Manage Agents",
+                    "Agent management",
+                    "Agent activity",
+                    "Account management"
+                ],
+                "title": "With Balance",
+                "route_name": "admin.agents.with.balance",
+                "menu_active": "admin.agents.with.balance"
+            },
+            {
+                "keyword": [
+                    "all agents",
+                    "Manage Agents",
+                    "Agent management",
+                    "Agent control",
+                    "Agent activity",
+                    "Agent analytics"
+                ],
+                "title": "All Agents",
+                "route_name": "admin.agents.all",
+                "menu_active": "admin.agents.all"
+            },
+            {
+                "keyword": [
+                    "send notification agents",
+                    "Manage Agents",
+                    "Agent notifications",
+                    "Agent management",
+                    "Agent activity"
+                ],
+                "title": "Send Notification",
+                "route_name": "admin.agents.notification.all",
+                "menu_active": "admin.agents.notification.all"
+            }
+        ]
+    },
+    "manage_merchants": {
+        "title": "Manage Merchants",
+        "icon": "las la-user-tie",
+        "counters": [
+            "bannedMerchantsCount",
+            "emailUnverifiedMerchantsCount",
+            "mobileUnverifiedMerchantsCount",
+            "kycUnverifiedMerchantsCount",
+            "kycPendingMerchantsCount"
+        ],
+        "menu_active": "admin.merchants*",
+        "submenu": [
+            {
+                "keyword": [
+                    "active merchants",
+                    "Manage Merchants",
+                    "Merchant management",
+                    "Merchant control",
+                    "Merchant status",
+                    "Merchant activity",
+                    "Merchant analytics"
+                ],
+                "title": "Active Merchants",
+                "route_name": "admin.merchants.active",
+                "menu_active": "admin.merchants.active"
+            },
+            {
+                "keyword": [
+                    "banned merchants",
+                    "Manage Merchants",
+                    "Merchant management",
+                    "Account bans",
+                    "Merchant activity"
+                ],
+                "title": "Banned Merchants",
+                "route_name": "admin.merchants.banned",
+                "menu_active": "admin.merchants.banned",
+                "counter": "bannedMerchantsCount"
+            },
+            {
+                "keyword": [
+                    "email unverified merchants",
+                    "Manage Merchants",
+                    "Merchant verification",
+                    "Merchant authentication",
+                    "Merchant management"
+                ],
+                "title": "Email Unverified",
+                "route_name": "admin.merchants.email.unverified",
+                "menu_active": "admin.merchants.email.unverified",
+                "counter": "emailUnverifiedMerchantsCount"
+            },
+            {
+                "keyword": [
+                    "mobile unverified merchants",
+                    "Manage Merchants",
+                    "Merchant verification",
+                    "Merchant authentication",
+                    "Merchant management"
+                ],
+                "title": "Mobile Unverified",
+                "route_name": "admin.merchants.mobile.unverified",
+                "menu_active": "admin.merchants.mobile.unverified",
+                "counter": "mobileUnverifiedMerchantsCount"
+            },
+            {
+                "keyword": [
+                    "kyc unverified merchants",
+                    "Manage Merchants",
+                    "Merchant verification",
+                    "Merchant authentication",
+                    "Merchant management"
+                ],
+                "title": "KYC Unverified",
+                "route_name": "admin.merchants.kyc.unverified",
+                "menu_active": "admin.merchants.kyc.unverified",
+                "counter": "kycUnverifiedMerchantsCount"
+            },
+            {
+                "keyword": [
+                    "kyc pending merchants",
+                    "Manage Merchants",
+                    "Merchant verification",
+                    "Merchant authentication",
+                    "Merchant management"
+                ],
+                "title": "KYC Pending",
+                "route_name": "admin.merchants.kyc.pending",
+                "menu_active": "admin.merchants.kyc.pending",
+                "counter": "kycPendingMerchantsCount"
+            },
+            {
+                "keyword": [
+                    "with balance merchants",
+                    "Manage Merchants",
+                    "Merchant management",
+                    "Merchant activity",
+                    "Account management"
+                ],
+                "title": "With Balance",
+                "route_name": "admin.merchants.with.balance",
+                "menu_active": "admin.merchants.with.balance"
+            },
+            {
+                "keyword": [
+                    "all merchants",
+                    "Manage Merchants",
+                    "Merchant management",
+                    "Merchant control",
+                    "Merchant activity",
+                    "Merchant analytics"
+                ],
+                "title": "All Merchants",
+                "route_name": "admin.merchants.all",
+                "menu_active": "admin.merchants.all"
+            },
+            {
+                "keyword": [
+                    "send notification merchants",
+                    "Manage Merchants",
+                    "Merchant notifications",
+                    "Merchant management",
+                    "Merchant activity"
+                ],
+                "title": "Send Notification",
+                "route_name": "admin.merchants.notification.all",
+                "menu_active": "admin.merchants.notification.all"
+            }
+        ]
+    },
+    "mobile_recharge": {
+        "title": "Mobile Recharge",
+        "icon": "la la-list",
+        "menu_active": "admin.mobile.recharge*",
+        "counters": [
+            "pendingMobileRechargeCount"
+        ],
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Mobile Recharge",
+                    "Mobile Recharge",
+                    "Pending Recharge",
+                    "Recharge Status",
+                    "Mobile Top-up",
+                    "Recharge Queue",
+                    "Recharge Processing",
+                    "Pending Top-up"
+                ],
+                "title": "Pending",
+                "route_name": "admin.mobile.recharge.pending",
+                "menu_active": [
+                    "admin.mobile.recharge.pending"
+                ],
+                "counter": "pendingMobileRechargeCount"
+            },
+            {
+                "keyword": [
+                    "Approved Mobile Recharge",
+                    "Mobile Recharge",
+                    "Approved Recharge",
+                    "Recharge Status",
+                    "Mobile Top-up",
+                    "Approved Top-up"
+                ],
+                "title": "Approved",
+                "route_name": "admin.mobile.recharge.approved",
+                "menu_active": [
+                    "admin.mobile.recharge.approved"
+                ]
+            },
+            {
+                "keyword": [
+                    "Rejected Mobile Recharge",
+                    "Mobile Recharge",
+                    "Rejected Recharge",
+                    "Recharge Status",
+                    "Mobile Top-up",
+                    "Rejected Top-up"
+                ],
+                "title": "Rejected",
+                "route_name": "admin.mobile.recharge.rejected",
+                "menu_active": [
+                    "admin.mobile.recharge.rejected"
+                ]
+            },
+            {
+                "keyword": [
+                    "Rejected",
+                    "Pending",
+                    "Approved",
+                    "Mobile Recharge",
+                    "All Recharge",
+                    "Recharge Status",
+                    "Mobile Top-up",
+                    "All Top-up"
+                ],
+                "title": "All",
+                "route_name": "admin.mobile.recharge.all",
+                "menu_active": [
+                    "admin.mobile.recharge.all"
+                ]
+            }
+        ]
+    },
+    "utility_bills": {
+        "title": "Utility Bills",
+        "icon": "la la-money-bill-wave-alt",
+        "menu_active": "admin.utility.bill*",
+        "counters": [
+            "pendingUtilityBillCount"
+        ],
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Utility Bill",
+                    "Utility Bill",
+                    "Pending Bill",
+                    "Bill Status",
+                    "Utility Payment",
+                    "Bill Queue",
+                    "Bill Processing",
+                    "Pending Payment"
+                ],
+                "title": "Pending",
+                "route_name": "admin.utility.bill.pending",
+                "menu_active": [
+                    "admin.utility.bill.pending"
+                ],
+                "counter": "pendingUtilityBillCount"
+            },
+            {
+                "keyword": [
+                    "Approved Utility Bill",
+                    "Utility Bill",
+                    "Approved Bill",
+                    "Bill Status",
+                    "Utility Payment",
+                    "Approved Payment"
+                ],
+                "title": "Approved",
+                "route_name": "admin.utility.bill.approved",
+                "menu_active": [
+                    "admin.utility.bill.approved"
+                ]
+            },
+            {
+                "keyword": [
+                    "Rejected Utility Bill",
+                    "Utility Bill",
+                    "Rejected Bill",
+                    "Bill Status",
+                    "Utility Payment",
+                    "Rejected Payment"
+                ],
+                "title": "Rejected",
+                "route_name": "admin.utility.bill.rejected",
+                "menu_active": [
+                    "admin.utility.bill.rejected"
+                ]
+            },
+            {
+                "keyword": [
+                    "All Utility Bills",
+                    "Utility Bill",
+                    "All Bills",
+                    "Bill Status",
+                    "Utility Payment",
+                    "All Payments"
+                ],
+                "title": "All",
+                "route_name": "admin.utility.bill.all",
+                "menu_active": [
+                    "admin.utility.bill.all"
+                ]
+            }
+        ]
+    },
+    "savings_account": {
+        "title": "Savings Account",
+        "icon": "las la-file-invoice-dollar",
+        "menu_active": "admin.saving.account*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Savings Account",
+                    "User Savings Account",
+                    "All Savings Account",
+                    "Dps Account"
+                ],
+                "title": "All Accounts",
+                "route_name": "admin.saving.account.all",
+                "menu_active": [
+                    "admin.saving.account.all"
+                ]
+            },
+            {
+                "keyword": [
+                    "Active Savings Account",
+                    "User Active Savings Account",
+                    "Active Account",
+                    "Active Dps Account"
+                ],
+                "title": "Active Accounts",
+                "route_name": "admin.saving.account.active",
+                "menu_active": [
+                    "admin.saving.account.active"
+                ]
+            },
+            {
+                "keyword": [
+                    "Matured Savings Account",
+                    " Savings Account",
+                    "Matured Account",
+                    "Matured Dps Account"
+                ],
+                "title": "Matured Accounts",
+                "route_name": "admin.saving.account.matured",
+                "menu_active": [
+                    "admin.saving.account.matured"
+                ]
+            },
+            {
+                "keyword": [
+                    "Closed Savings Account",
+                    "User Closed Savings Account",
+                    "Closed Account",
+                    "Closed Dps Account"
+                ],
+                "title": "Closed Accounts",
+                "route_name": "admin.saving.account.closed",
+                "menu_active": [
+                    "admin.saving.account.closed"
+                ]
+            }
+        ]
+    },
+    "donation": {
+        "keyword": [
+            "Donation",
+            "All Donation",
+            "Donate"
+        ],
+        "title": "Donation",
+        "icon": "las la-hand-holding-usd",
+        "route_name": "admin.donation.all",
+        "menu_active": "admin.donation.all"
+    },
+    "bank_transfers": {
+        "title": "Bank Transfers",
+        "icon": "la la-university",
+        "menu_active": "admin.bank.transfer*",
+        "counters": [
+            "pendingBankTransferCount"
+        ],
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Bank Transfer",
+                    "Bank Transfer",
+                    "Pending Transfer",
+                    "Transfer Status",
+                    "Bank Payment",
+                    "Transfer Queue",
+                    "Transfer Processing",
+                    "Pending Payment"
+                ],
+                "title": "Pending",
+                "route_name": "admin.bank.transfer.pending",
+                "menu_active": [
+                    "admin.bank.transfer.pending"
+                ],
+                "counter": "pendingBankTransferCount"
+            },
+            {
+                "keyword": [
+                    "Approved Bank Transfer",
+                    "Bank Transfer",
+                    "Approved Transfer",
+                    "Transfer Status",
+                    "Bank Payment",
+                    "Approved Payment"
+                ],
+                "title": "Approved",
+                "route_name": "admin.bank.transfer.approved",
+                "menu_active": [
+                    "admin.bank.transfer.approved"
+                ]
+            },
+            {
+                "keyword": [
+                    "Rejected Bank Transfer",
+                    "Bank Transfer",
+                    "Rejected Transfer",
+                    "Transfer Status",
+                    "Bank Payment",
+                    "Rejected Payment"
+                ],
+                "title": "Rejected",
+                "route_name": "admin.bank.transfer.rejected",
+                "menu_active": [
+                    "admin.bank.transfer.rejected"
+                ]
+            },
+            {
+                "keyword": [
+                    "All Bank Transfers",
+                    "Bank Transfer",
+                    "All Transfers",
+                    "Transfer Status",
+                    "Bank Payment",
+                    "All Payments"
+                ],
+                "title": "All",
+                "route_name": "admin.bank.transfer.all",
+                "menu_active": [
+                    "admin.bank.transfer.all"
+                ]
+            }
+        ]
+    },
+    "insurance": {
+        "keyword": [
+            "Insurance Payment",
+            "Pay Insurance",
+            "Insurance",
+            "Insurance Bill",
+            "Insurance Premium",
+            "Insurance Contribution",
+            "Insurance Policy Payment"
+        ],
+        "title": "Insurance Pay",
+        "icon": "las la-archive",
+        "menu_active": "admin.insurance.payment*",
+        "counters": [
+            "pendingInsurancePaymentCount"
+        ],
+        "submenu": [
+            {
+                "keyword": [
+                    "Insurance Payment",
+                    "Pending Insurance Payment"
+                ],
+                "title": "Pending",
+                "route_name": "admin.insurance.payment.pending",
+                "menu_active": [
+                    "admin.insurance.payment.pending"
+                ],
+                "counter": "pendingInsurancePaymentCount"
+            },
+            {
+                "keyword": [
+                    "Insurance Payment",
+                    "Completed Insurance Payment"
+                ],
+                "title": "Completed",
+                "route_name": "admin.insurance.payment.completed",
+                "menu_active": [
+                    "admin.insurance.payment.completed"
+                ]
+            },
+            {
+                "keyword": [
+                    "Insurance Payment",
+                    "Cancelled Insurance Payment"
+                ],
+                "title": "Cancelled",
+                "route_name": "admin.insurance.payment.cancelled",
+                "menu_active": [
+                    "admin.insurance.payment.cancelled"
+                ]
+            },
+            {
+                "keyword": [
+                    "Insurance Payment",
+                    "All Insurance Payment"
+                ],
+                "title": "All",
+                "route_name": "admin.insurance.payment.all",
+                "menu_active": [
+                    "admin.insurance.payment.all"
+                ]
+            }
+        ]
+    },
+    "invoice": {
+        "keyword": [
+            "Invoice",
+            "Bill",
+            "Payment Request",
+            "Receipt",
+            "Billing Statement",
+            "Sales Invoice",
+            "Service Invoice"
+        ],
+        "title": "Invoice",
+        "icon": "las la-file-contract",
+        "route_name": "admin.invoice.index",
+        "menu_active": "admin.invoice.index"
+    },
+    "auto_payments": {
+        "title": "Auto Payments",
+        "icon": "las la-money-bill-wave-alt",
+        "menu_active": "admin.auto.payment*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Auto Payment Active",
+                    "Auto Payment Enable",
+                    "Direct Debit",
+                    "Scheduled Payments Active",
+                    "Enabled Auto Payment"
+                ],
+                "title": "Active",
+                "route_name": "admin.auto.payment.active",
+                "menu_active": [
+                    "admin.auto.payment.active"
+                ]
+            },
+            {
+                "keyword": [
+                    "Auto Payment Off",
+                    "Disabled Auto Payment",
+                    "Auto Debit Inactive",
+                    "Scheduled Payments Inactive"
+                ],
+                "title": "Inactive",
+                "route_name": "admin.auto.payment.inactive",
+                "menu_active": [
+                    "admin.auto.payment.inactive"
+                ]
+            },
+            {
+                "keyword": [
+                    "All",
+                    "Auto Payment",
+                    "Automatic Billing",
+                    "Direct Debit",
+                    "Scheduled Payments"
+                ],
+                "title": "All",
+                "route_name": "admin.auto.payment.all",
+                "menu_active": [
+                    "admin.auto.payment.all"
+                ]
+            }
+        ]
+    },
+    "deposits": {
+        "header": "PAYMENT & OTHERS",
+        "title": "Deposits",
+        "icon": "las la-file-invoice-dollar",
+        "counters": [
+            "pendingDepositsCount"
+        ],
+        "menu_active": "admin.deposit*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit control",
+                    "Deposit status",
+                    "Deposit activity"
+                ],
+                "title": "Pending Deposits",
+                "route_name": "admin.deposit.pending",
+                "menu_active": "admin.deposit.pending",
+                "counter": "pendingDepositsCount",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Approved Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit activity"
+                ],
+                "title": "Approved Deposits",
+                "route_name": "admin.deposit.approved",
+                "menu_active": "admin.deposit.approved",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Successful Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit activity"
+                ],
+                "title": "Successful Deposits",
+                "route_name": "admin.deposit.successful",
+                "menu_active": "admin.deposit.successful",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Rejected Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit activity"
+                ],
+                "title": "Rejected Deposits",
+                "route_name": "admin.deposit.rejected",
+                "menu_active": "admin.deposit.rejected",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Initiated Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit activity"
+                ],
+                "title": "Initiated Deposits",
+                "route_name": "admin.deposit.initiated",
+                "menu_active": "admin.deposit.initiated",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "All Deposits",
+                    "Deposits",
+                    "Deposit management",
+                    "Deposit control",
+                    "Deposit activity"
+                ],
+                "title": "All Deposits",
+                "route_name": "admin.deposit.list",
+                "menu_active": "admin.deposit.list",
+                "params": {
+                    "user_id": ""
+                }
+            }
+        ]
+    },
+    "withdrawals": {
+        "title": "Withdrawals",
+        "icon": "la la-bank",
+        "counters": [
+            "pendingWithdrawCount"
+        ],
+        "menu_active": "admin.withdraw.data*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Withdrawals",
+                    "Withdrawals",
+                    "Withdrawal management",
+                    "Withdrawal control",
+                    "Withdrawal status",
+                    "Withdrawal activity"
+                ],
+                "title": "Pending Withdrawals",
+                "route_name": "admin.withdraw.data.pending",
+                "menu_active": "admin.withdraw.data.pending",
+                "counter": "pendingWithdrawCount",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Approved Withdrawals",
+                    "Withdrawals",
+                    "Withdrawal management",
+                    "Withdrawal activity"
+                ],
+                "title": "Approved Withdrawals",
+                "route_name": "admin.withdraw.data.approved",
+                "menu_active": "admin.withdraw.data.approved",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Rejected Withdrawals",
+                    "Withdrawals",
+                    "Withdrawal management",
+                    "Withdrawal activity"
+                ],
+                "title": "Rejected Withdrawals",
+                "route_name": "admin.withdraw.data.rejected",
+                "menu_active": "admin.withdraw.data.rejected",
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "All Withdrawals",
+                    "Withdrawals",
+                    "Withdrawal management",
+                    "Withdrawal control",
+                    "Withdrawal activity"
+                ],
+                "title": "All Withdrawals",
+                "route_name": "admin.withdraw.data.all",
+                "menu_active": "admin.withdraw.data.all",
+                "params": {
+                    "user_id": ""
+                }
+            }
+        ]
+    },
+    "support_ticket": {
+        "title": "Support Ticket",
+        "icon": "la la-ticket",
+        "counters": [
+            "pendingTicketCount"
+        ],
+        "menu_active": "admin.ticket*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Pending Ticket",
+                    "Support Ticket",
+                    "Ticket management",
+                    "Ticket control",
+                    "Ticket status",
+                    "Ticket activity"
+                ],
+                "title": "Pending Ticket",
+                "route_name": "admin.ticket.pending",
+                "menu_active": "admin.ticket.pending",
+                "counter": "pendingTicketCount"
+            },
+            {
+                "keyword": [
+                    "Closed Ticket",
+                    "Support Ticket",
+                    "Ticket management",
+                    "Ticket activity"
+                ],
+                "title": "Closed Ticket",
+                "route_name": "admin.ticket.closed",
+                "menu_active": "admin.ticket.closed"
+            },
+            {
+                "keyword": [
+                    "Answered Ticket",
+                    "Support Ticket",
+                    "Ticket management",
+                    "Ticket activity"
+                ],
+                "title": "Answered Ticket",
+                "route_name": "admin.ticket.answered",
+                "menu_active": "admin.ticket.answered"
+            },
+            {
+                "keyword": [
+                    "All Ticket",
+                    "Support Ticket",
+                    "Ticket management",
+                    "Ticket control",
+                    "Ticket activity"
+                ],
+                "title": "All Ticket",
+                "route_name": "admin.ticket.index",
+                "menu_active": "admin.ticket.index"
+            }
+        ]
+    },
+    "reports": {
+        "title": "Report",
+        "icon": "la la-list",
+        "menu_active": "admin.report*",
+        "submenu": [
+            {
+                "keyword": [
+                    "Transaction Log",
+                    "Report",
+                    "Transaction report",
+                    "Transaction history",
+                    "Transaction activity",
+                    "balance sheet",
+                    "balance log",
+                    "balance history"
+                ],
+                "title": "Transaction History",
+                "route_name": "admin.report.transaction",
+                "menu_active": [
+                    "admin.report.transaction",
+                    "admin.report.transaction.search"
+                ],
+                "params": {
+                    "user_id": ""
+                }
+            },
+            {
+                "keyword": [
+                    "Login History",
+                    "Report",
+                    "Login report",
+                    "Login history",
+                    "Login activity"
+                ],
+                "title": "Login History",
+                "route_name": "admin.report.login.history",
+                "menu_active": [
+                    "admin.report.login.history",
+                    "admin.report.login.ipHistory"
+                ]
+            },
+            {
+                "keyword": [
+                    "Notification History",
+                    "Report",
+                    "Notification report",
+                    "Notification history",
+                    "Notification activity",
+                    "email log",
+                    "email history",
+                    "sms log",
+                    "sms history",
+                    "push notification log",
+                    "push notification history"
+                ],
+                "title": "Notification History",
+                "route_name": "admin.report.notification.history",
+                "menu_active": "admin.report.notification.history"
+            }
+        ]
+    },
+    "system_setting": {
+        "header": "SETTINGS",
+        "keyword": [
+            "System Setting",
+            "setting",
+            "notification templates",
+            "System configuration",
+            "System preferences",
+            "Configuration management",
+            "System setup"
+        ],
+        "title": "System Setting",
+        "icon": "las la-life-ring",
+        "route_name": "admin.setting.system",
+        "menu_active": [
+            "admin.setting.system",
+            "admin.setting.general",
+            "admin.setting.system.configuration",
+            "admin.setting.logo.icon",
+            "admin.extensions.index",
+            "admin.language.manage",
+            "admin.language.key",
+            "admin.seo",
+            "admin.kyc.setting",
+            "admin.frontend.templates",
+            "admin.frontend.manage.*",
+            "admin.maintenance.mode",
+            "admin.setting.cookie",
+            "admin.setting.custom.css",
+            "admin.setting.sitemap",
+            "admin.setting.robot",
+            "admin.setting.notification.global.email",
+            "admin.setting.notification.global.sms",
+            "admin.setting.notification.global.push",
+            "admin.setting.notification.email",
+            "admin.setting.notification.sms",
+            "admin.setting.notification.push",
+            "admin.setting.notification.templates",
+            "admin.setting.notification.template.edit",
+            "admin.frontend.index",
+            "admin.frontend.sections*",
+            "admin.gateway*",
+            "admin.withdraw.method*",
+            "admin.setting.app.purchase",
+            "admin.mobile.operator.all",
+            "admin.setup.utility.bill.all",
+            "admin.setup.donation.all",
+            "admin.setup.bank.transfer.all",
+            "admin.airtime.countries",
+            "admin.transaction.charges",
+            "admin.module.setting",
+            "admin.api.config.reloadly",
+            "admin.setting.qr.code.template"
+        ]
+    },
+    "extra": {
+        "title": "Extra",
+        "icon": "la la-server",
+        "menu_active": "admin.system*",
+        "counters": [
+            "updateAvailable"
+        ],
+        "submenu": [
+            {
+                "keyword": [
+                    "Application",
+                    "System",
+                    "Application management",
+                    "Application settings",
+                    "System information",
+                    "version",
+                    "laravel",
+                    "timezone"
+                ],
+                "title": "Application",
+                "route_name": "admin.system.info",
+                "menu_active": "admin.system.info"
+            },
+            {
+                "keyword": [
+                    "Server",
+                    "System",
+                    "Server management",
+                    "Server settings",
+                    "System information",
+                    "version",
+                    "php version",
+                    "software",
+                    "ip address",
+                    "server ip address",
+                    "server port",
+                    "http host"
+                ],
+                "title": "Server",
+                "route_name": "admin.system.server.info",
+                "menu_active": "admin.system.server.info"
+            },
+            {
+                "keyword": [
+                    "Cache",
+                    "System",
+                    "Cache management",
+                    "Cache optimization",
+                    "System performance",
+                    "clear cache"
+                ],
+                "title": "Cache",
+                "route_name": "admin.system.optimize",
+                "menu_active": "admin.system.optimize"
+            },
+            {
+                "keyword": [
+                    "Update",
+                    "System",
+                    "Update management",
+                    "System update",
+                    "Software updates",
+                    "version update",
+                    "upgrade",
+                    "latest version"
+                ],
+                "title": "Update",
+                "route_name": "admin.system.update",
+                "menu_active": "admin.system.update*",
+                "counter": "updateAvailable"
+            }
+        ]
+    },
+    "report_and_request": {
+        "keyword": [
+            "Report & Request",
+            "Report and Request",
+            "Reports and Requests",
+            "Reporting and Requests",
+            "Report management",
+            "Request management",
+            "feature request",
+            "bug report"
+        ],
+        "title": "Report & Request",
+        "icon": "las la-bug",
+        "route_name": "admin.request.report",
+        "menu_active": "admin.request.report"
+    }
+}

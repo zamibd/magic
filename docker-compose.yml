@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  nginx:
+    image: nginx:alpine
+    container_name: imzami_nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./app:/var/www/html
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - php
+
+  php:
+    build:
+      context: ./docker/php
+    container_name: imzami_php
+    volumes:
+      - ./app:/var/www/html
+
+  db:
+    image: mariadb:lts
+    container_name: imzami_db
+    restart: always
+    environment:
+      MARIADB_ROOT_PASSWORD: Docker@11221099
+      MARIADB_DATABASE: app_database
+      MARIADB_USER: app_database
+      MARIADB_PASSWORD: Docker@11221099
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

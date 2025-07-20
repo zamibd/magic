@@ -1,0 +1,62 @@
+<?php
+
+namespace App\Models;
+
+use App\Constants\Status;
+use App\Traits\ApiQuery;
+use Illuminate\Database\Eloquent\Casts\Attribute;
+use Illuminate\Database\Eloquent\Model;
+
+class MobileRecharge extends Model
+{
+    use ApiQuery;
+
+    protected $appends = ['status_badge'];
+
+    public function mobileOperator()
+    {
+        return $this->belongsTo(MobileOperator::class);
+    }
+
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function getTrx()
+    {
+        return $this->belongsTo(Transaction::class, 'trx', 'trx');
+    }
+
+    public function scopePending($query)
+    {
+        return $query->where('status', Status::PENDING);
+    }
+
+    public function scopeApproved($query)
+    {
+        return $query->where('status', Status::APPROVED);
+    }
+
+    public function scopeRejected($query)
+    {
+        return $query->where('status', Status::REJECTED);
+    }
+
+    public function statusBadge(): Attribute
+    {
+        return new Attribute(
+            function () {
+                $html = '';
+                if ($this->status == Status::PENDING) {
+                    $html = '<span class="badge badge--warning">' . trans('Pending') . '</span>';
+                } elseif ($this->status == Status::APPROVED) {
+                    $html = '<span class="badge badge--success">' . trans('Approved') . '</span>';
+                } elseif ($this->status == Status::REJECTED) {
+                    $html = '<span class="badge badge--danger">' . trans('Rejected') . '</span>';
+                }
+                return $html;
+            }
+        );
+    }
+}

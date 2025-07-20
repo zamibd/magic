@@ -1,0 +1,1 @@
+var firebaseConfig = {"apiKey":"AIzaSyD4cdBmUUQiADOIXxsyIUeOTVi2D7LCC1Y","authDomain":"viserpay-81fcd.firebaseapp.com","projectId":"viserpay-81fcd","storageBucket":"viserpay-81fcd.appspot.com","messagingSenderId":"1088275625405","appId":"1:1088275625405:web:9c4532d3473282f13b4ed4","measurementId":"G-CY3JF3M0BY"}
