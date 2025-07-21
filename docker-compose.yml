@@ -4,6 +4,7 @@ services:
   nginx:
     image: nginx:alpine
     container_name: imzami_nginx
+    restart: always
     ports:
       - "80:80"
     volumes:
@@ -11,30 +12,37 @@ services:
       - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf
     depends_on:
       - php
+    networks:
+      - imzami_net
 
   php:
-    build:
-      context: ./docker/php
+    image: php:8.2-fpm-alpine
     container_name: imzami_php
+    restart: always
+    working_dir: /var/www/html
     volumes:
       - ./app:/var/www/html
     depends_on:
       - redis
+    networks:
+      - imzami_net
 
   db:
-    image: mariadb:lts
+    image: mariadb:lts # Alpine-supported variant নেই, তাই full image রাখা হয়েছে
     container_name: imzami_db
     restart: always
     environment:
-      MARIADB_ROOT_PASSWORD: Docker@11221099
-      MARIADB_DATABASE: app_database
-      MARIADB_USER: app_database
-      MARIADB_PASSWORD: Docker@11221099
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
     volumes:
       - db_data:/var/lib/mysql
+    networks:
+      - imzami_net
 
   phpmyadmin:
-    image: phpmyadmin:latest
+    image: phpmyadmin:alpine # ✅ Alpine-supported variant
     container_name: imzami_phpmyadmin
     restart: always
     ports:
@@ -43,16 +51,28 @@ services:
       PMA_HOST: db
       PMA_PORT: 3306
       PMA_USER: root
-      PMA_PASSWORD: Docker@11221099
+      PMA_PASSWORD: ${DB_ROOT_PASSWORD}
     depends_on:
       - db
+    networks:
+      - imzami_net
 
   redis:
-    image: redis:latest
+    image: redis:alpine
     container_name: imzami_redis
     restart: always
     ports:
       - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - imzami_net
 
 volumes:
   db_data:
+
+networks:
+  imzami_net:
