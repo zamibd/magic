@@ -1,21 +1,28 @@
-# Use a specific, lightweight Alpine base image for security and speed
+# Laravel-ready Alpine-based PHP image
 FROM php:8.3-fpm-alpine
 
-# Install Composer globally using the recommended multi-stage build method
+# Install Composer globally (multi-stage efficient strategy)
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 
-# Install persistent system dependencies and PHP extensions in a single RUN command to optimize layers
+# Set the working directory for Laravel app
+WORKDIR /var/www/html
+
+# Install system dependencies, timezone setup, and PHP extensions
 RUN apk add --no-cache \
-        git \
-        autoconf \
-        build-base \
-        libzip-dev \
-        mariadb-connector-c-dev \
-        $PHPIZE_DEPS \
+    git \
+    bash \
+    tzdata \
+    autoconf \
+    build-base \
+    libzip-dev \
+    mariadb-connector-c-dev \
+    $PHPIZE_DEPS \
+    && cp /usr/share/zoneinfo/Asia/Dubai /etc/localtime \
+    && echo "Asia/Dubai" > /etc/timezone \
     && pecl install redis \
     && docker-php-ext-enable redis \
     && docker-php-ext-install pdo_mysql mysqli zip \
     && apk del autoconf build-base $PHPIZE_DEPS
 
-# Set the working directory for the application
-WORKDIR /var/www/html
+# Optional: copy custom PHP config (if any)
+# COPY ./docker/php/custom.ini /usr/local/etc/php/conf.d/
